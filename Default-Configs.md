@@ -26,5 +26,9 @@ You can add an entry for each livery you want to affect. You can also specify mu
 >[!NOTE]
 > If you want to affect all liveries of a car type (i.e. all 4 autorack colours), you will have to add an entry for each livery.
 
+>[!TIP]
+> Leave the DefaultIds array empty to make a livery never spawn with a modification.
+> Omit the entry entirely to not affect chances instead.
+
 >[!WARNING]
 > If 2 modifications are not compatible, the first one on the list takes precedence.
