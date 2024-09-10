@@ -13,8 +13,8 @@ Certain components provide a dropdown with a selection of preset materials, that
 | Freight Wagon   | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Passenger Coach | ✔️ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Caboose         | ✔️ | ✔️ | ❌ | ✔️ | ❌ | ❌ | ❌ | ✔️ |
-| DE2-480         | ✔️ | ✔️ | 1️⃣ | ✔️ | ✔️ | ✔️ | ✔️ | 1️⃣ |
-| DE6-860         | ✔️ | ✔️ | 2️⃣ | ✔️ | ✔️ | ✔️ | ✔️ | 2️⃣ |
+| DE2-480         | ✔️ | ✔️ | 1 | ✔️ | ✔️ | ✔️ | ✔️ | 1 |
+| DE6-860         | ✔️ | ✔️ | 2 | ✔️ | ✔️ | ✔️ | ✔️ | 2 |
 | DH4-670         | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | DM3-540         | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | S060-440        | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
@@ -25,5 +25,5 @@ Certain components provide a dropdown with a selection of preset materials, that
 | Handcar         | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Custom          | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
-1️⃣ - DE2 has the control deck material available and its exploded version.
-2️⃣ - DE6 has the engine material available and its exploded version.
+1. DE2 has the control deck material available and its exploded version.
+2. DE6 has the engine material available and its exploded version.
