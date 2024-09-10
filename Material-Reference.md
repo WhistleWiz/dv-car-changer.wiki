@@ -6,83 +6,24 @@ Certain components provide a dropdown with a selection of preset materials, that
 > [!IMPORTANT]
 > Selecting a material that is not supported by the current car will render the mesh in bright pink.
 
-# Body Default
+# Reference table
 
-Available on all cars, this is the default option and provides the default material seen on the outside of the car.
+| Material        | Body Default | Interior Default | Interior Extra | Windows | Body Exploded | Interior Exploded | Interior Extra Exploded | Broken Windows |
+| --------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Freight Wagon   | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Passenger Coach | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Caboose         | ✔️ | ✔️ | ❌ | ✔️ | ❌ | ❌ | ❌ | ✔️ |
+| DE2-480         | ✔️ | ✔️ | 1️⃣ | ✔️ | ✔️ | ✔️ | ✔️ | 1️⃣ |
+| DE6-860         | ✔️ | ✔️ | 2️⃣ | ✔️ | ✔️ | ✔️ | ✔️ | 2️⃣ |
+| DH4-670         | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| DM3-540         | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| S060-440        | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| S282-730A       | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| S282-730B       | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| BE2-260         | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| DE6-860S        | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Handcar         | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Custom          | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
-# Interior Default
-
-The default material for the interior of cars. Available on:
-
-* DE2
-* DE6
-* DH4
-* DM3
-* S060
-* S282A
-* Microshunter
-* Caboose
-
-# Interior Extra
-
-| Car | Value |
-| --- | ----- |
-| DE2 | Controls deck |
-| DE6 | Engine |
-
-# Windows
-
-The material used on windows. Available on:
-
-* DE2
-* DE6
-* DH4
-* DM3
-* S060
-* S282A
-* Microshunter
-* Caboose
-* Passenger Coach
-
-# Body Exploded
-
-The material used on exploded vehicles. Available on:
-
-* DE2
-* DE6
-* DH4
-* DM3
-* S060
-* S282A
-* Microshunter
-
-# Interior Exploded
-
-The material used on the interior of exploded vehicles. Available on:
-
-* DE2
-* DE6
-* DH4
-* DM3
-* S060
-* S282A
-* Microshunter
-
-# Interior Extra Exploded
-
-| Car | Value |
-| --- | ----- |
-| DE2 | Exploded controls deck |
-| DE6 | Exploded engine |
-
-# Broken Windows
-
-The material used on broken windows. Available on:
-
-* DE2
-* DE6
-* DH4
-* DM3
-* S060
-* S282A
-* Microshunter
+1️⃣ - DE2 has the control deck material available and its exploded version.
+2️⃣ - DE6 has the engine material available and its exploded version.
