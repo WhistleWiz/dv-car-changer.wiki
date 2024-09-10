@@ -11,7 +11,7 @@ Certain components provide a dropdown with a selection of preset materials, that
 | Material        | Body Default | Interior Default | Interior Extra | Windows | Body Exploded | Interior Exploded | Interior Extra Exploded | Broken Windows |
 | --------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Freight Wagon   | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Passenger Coach | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Passenger Coach | ✔️ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌ |
 | Caboose         | ✔️ | ✔️ | ❌ | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | DE2-480         | ✔️ | ✔️ | 1️⃣ | ✔️ | ✔️ | ✔️ | ✔️ | 1️⃣ |
 | DE6-860         | ✔️ | ✔️ | 2️⃣ | ✔️ | ✔️ | ✔️ | ✔️ | 2️⃣ |
