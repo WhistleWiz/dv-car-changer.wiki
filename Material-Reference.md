@@ -2,6 +2,7 @@ Certain components provide a dropdown with a selection of preset materials, that
 
 > [!NOTE]
 > Custom Car Configs do not support this feature, you must instead select `From Path` and provide the path to the object with the material.
+> This can also be used to reference any other material not available here.
 
 > [!IMPORTANT]
 > Selecting a material that is not supported by the current car will render the mesh in bright pink.
