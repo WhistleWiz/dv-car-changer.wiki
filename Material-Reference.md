@@ -9,19 +9,19 @@ Certain components provide a dropdown with a selection of preset materials, that
 
 # Reference table
 
-| Material        | Body Default | Interior Default | Interior Extra | Windows | Body Exploded | Interior Exploded | Interior Extra Exploded | Broken Windows |
+| Material        | Body | Interior | Windows | Extra 1 | Body Exploded | Interior Exploded | Broken Windows | Extra 1 Exploded |
 | --------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Freight Wagon   | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Passenger Coach | ✔️ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌ |
-| Caboose         | ✔️ | ✔️ | ❌ | ✔️ | ❌ | ❌ | ❌ | ✔️ |
-| DE2-480         | ✔️ | ✔️ | 1 | ✔️ | ✔️ | ✔️ | ✔️ | 1 |
-| DE6-860         | ✔️ | ✔️ | 2 | ✔️ | ✔️ | ✔️ | ✔️ | 2 |
-| DH4-670         | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| DM3-540         | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| S060-440        | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| S282-730A       | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
-| S282-730B       | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| BE2-260         | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
+| Passenger Coach | ✔️ | ❌ | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Caboose         | ✔️ | ✔️ | ✔️ | ❌ | ❌ | ❌ | ✔️ | ❌ |
+| DE2-480         | ✔️ | ✔️ | ✔️ | 1 | ✔️ | ✔️ | ✔️ | 1 |
+| DE6-860         | ✔️ | ✔️ | ✔️ | 2 | ✔️ | ✔️ | ✔️ | 2 |
+| DH4-670         | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ |
+| DM3-540         | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ |
+| S060-440        | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ |
+| S282-730A       | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ |
+| S282-730B       | ✔️ | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| BE2-260         | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ |
 | DE6-860S        | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Handcar         | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Custom          | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
