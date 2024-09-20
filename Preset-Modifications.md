@@ -1,10 +1,11 @@
 In the main mod's settings, you can set presets of modifications you want to spawn instead of random combinations. It starts empty, but it can look like this:
 
-![image](https://github.com/user-attachments/assets/2167aefb-c9fa-4d67-a9ec-7c641b82b9be)
+![image](https://github.com/user-attachments/assets/13ff1385-66af-43f2-aed1-b387a333bd2f)
 
-* The button at the bottom of the list allows adding a new entry, and the `[ - ]` button next to each livery removes it.
+* The button at the bottom of the list allows adding a new entry, and the `[ × ]` button next to each livery removes it.
 * The `[ + ]` and `[ - ]` buttons add or remove a slot for a modification.
 * The option `Allow Randoms Together` allows spawning a random modification on top of the preset.
+* The selector dropdowns show you all installed liveries and configs.
 
 You can add an entry for each livery you want to affect. You can also specify multiple modifications at once, if you want to combine them. It's also possible to have multiple entries for the same livery, in which case one entry is picked at random.
 
