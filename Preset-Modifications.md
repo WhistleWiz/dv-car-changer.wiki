@@ -16,3 +16,58 @@ You can add an entry for each livery you want to affect. You can also specify mu
 
 >[!WARNING]
 > If 2 modifications are not compatible, the first one on the list takes precedence.
+
+### Vanilla Liveries
+
+The following is a list of all the liveries in the base game.
+
+<details>
+
+<summary>Expand</summary>
+
+* LocoDE2
+* LocoS282A
+* LocoS282B
+* LocoS060
+* LocoDE6
+* LocoDE6Slug
+* LocoDH4
+* LocoDM3
+* LocoMicroshunter
+* FlatbedEmpty
+* FlatbedStakes
+* FlatbedMilitary
+* AutorackRed
+* AutorackBlue
+* AutorackGreen
+* AutorackYellow
+* TankOrange
+* TankWhite
+* TankYellow
+* TankBlue
+* TankChrome
+* TankBlack
+* TankShortMilk
+* StockRed
+* StockGreen
+* StockBrown
+* BoxcarBrown
+* BoxcarGreen
+* BoxcarPink
+* BoxcarRed
+* BoxcarMilitary
+* RefrigeratorWhite
+* HopperBrown
+* HopperTeal
+* HopperYellow
+* GondolaRed
+* GondolaGreen
+* GondolaGray
+* PassengerRed
+* PassengerGreen
+* PassengerBlue
+* HandCar
+* CabooseRed
+* NuclearFlask
+
+</details>
