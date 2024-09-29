@@ -13,3 +13,13 @@ For other issues, either report an issue here on GitHub or head over to the [Alt
 The documentation is still a work in progress, but should cover the basics already.
 
 I recommend using [Runtime Unity Editor](https://github.com/ManlyMarco/RuntimeUnityEditor) to analyse car object structures in depth. This is especially useful for components taking in paths to transforms. Please note how cars are made of 2 objects, the car itself and the interior.
+
+### Getting started
+
+1. Open your Unity project settings, and find the Player tab.
+2. In the Other Settings dropdown, change the color space to `Linear`.
+3. In the XR Settings dropdown, set Virtual Reality Enabled to `true`, and Stereo Rendering Mode to `Single Pass`.
+4. Import the CarChanger package.
+
+> [!IMPORTANT]
+> Make sure your Unity version is 2019.4.40!
