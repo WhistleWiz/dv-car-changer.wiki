@@ -20,6 +20,8 @@ I recommend using [Runtime Unity Editor](https://github.com/ManlyMarco/RuntimeUn
 2. In the Other Settings dropdown, change the color space to `Linear`.
 3. In the XR Settings dropdown, set Virtual Reality Enabled to `true`, and Stereo Rendering Mode to `Single Pass`.
 4. Import the CarChanger package.
+5. If you do not have it yet, also add [Language Helper](https://github.com/derail-valley-modding/language-helper) to your project. You can just copy the `DVLangHelper.Data.dll` from your mod folder too.
+6. Right click the project view to create the assets you need.
 
 > [!IMPORTANT]
 > Make sure your Unity version is 2019.4.40!
