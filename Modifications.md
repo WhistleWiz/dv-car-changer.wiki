@@ -70,6 +70,19 @@ Changes supported:
 
 The gear shifting plaque (under the gear levers) can be left visible when hiding the interior.
 
+### DM1U-150 (Utility Rail Vehicle)
+Changes supported:
+* Body
+* Interior LOD
+* Interior
+* Bogies
+* Rear door
+* Interior door
+* Headlights
+
+The dashboard (inside the cab, where the controls are) can be left visible when hiding the interior.
+The DM1U-150 does not support exploded versions.
+
 # Steam
 
 ### S060-440
